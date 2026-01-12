@@ -3,7 +3,7 @@ package log
 import (
 	"bytes"
 	"context"
-	"io/ioutil"
+	"io"
 	"os"
 	"reflect"
 	"runtime"
@@ -158,7 +158,7 @@ func TestPrintkv(t *testing.T) {
 
 		Printkv(context.Background(), ex.keyvals...)
 
-		read, err := ioutil.ReadAll(buf)
+		read, err := io.ReadAll(buf)
 		if err != nil {
 			SetOutput(os.Stdout)
 			t.Fatal("read buffer error:", err)
@@ -186,7 +186,7 @@ func TestMessagef(t *testing.T) {
 
 	Printf(context.Background(), "test round %d", 0)
 
-	read, err := ioutil.ReadAll(buf)
+	read, err := io.ReadAll(buf)
 	if err != nil {
 		t.Fatal("read buffer error:", err)
 	}
@@ -213,7 +213,7 @@ func TestPrintkvStack(t *testing.T) {
 	wrapped := errors.Wrap(root)
 	Printkv(context.Background(), KeyError, wrapped)
 
-	read, err := ioutil.ReadAll(buf)
+	read, err := io.ReadAll(buf)
 	if err != nil {
 		t.Fatal("read buffer error:", err)
 	}
@@ -245,7 +245,7 @@ func TestError(t *testing.T) {
 	wrapped := errors.Wrap(root)
 	Error(context.Background(), wrapped, "failure x ", 0)
 
-	read, err := ioutil.ReadAll(buf)
+	read, err := io.ReadAll(buf)
 	if err != nil {
 		t.Fatal("read buffer error:", err)
 	}
@@ -290,7 +290,7 @@ func TestHelperStack(t *testing.T) {
 
 	Error(context.Background(), errors.New("boo"), "failure x ", 0)
 
-	read, err := ioutil.ReadAll(buf)
+	read, err := io.ReadAll(buf)
 	if err != nil {
 		t.Fatal("read buffer error:", err)
 	}

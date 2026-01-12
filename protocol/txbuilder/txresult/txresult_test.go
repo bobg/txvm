@@ -33,6 +33,9 @@ func TestResult(t *testing.T) {
 		derived := testutil.TestXPrv.Derive(path)
 		return derived.Sign(data), nil
 	})
+	if err != nil {
+		t.Fatal(err)
+	}
 	tx, err := tpl.Tx()
 	if err != nil {
 		t.Fatal(err)

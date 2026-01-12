@@ -148,7 +148,7 @@ func (s *Snapshot) ApplyTx(p *bc.CommitmentsTx) error {
 	for _, n := range p.Tx.Nonces {
 		// Add new nonces. They must not conflict with nonces already
 		// present.
-		nc, _ := p.NonceCommitments[n.ID]
+		nc := p.NonceCommitments[n.ID]
 		if nonceTree.Contains(nc) {
 			return errors.Wrapf(ErrConflictingNonce, "nonce %x", n.ID.Bytes())
 		}

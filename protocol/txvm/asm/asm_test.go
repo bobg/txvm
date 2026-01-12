@@ -2,7 +2,7 @@ package asm
 
 import (
 	"bytes"
-	"io/ioutil"
+	"os"
 	"testing"
 
 	"github.com/bobg/txvm/protocol/txvm/op"
@@ -71,7 +71,7 @@ func TestAssembler(t *testing.T) {
 
 func BenchmarkAssemble(b *testing.B) {
 	b.StopTimer()
-	prog, err := ioutil.ReadFile("exampletx.asm")
+	prog, err := os.ReadFile("exampletx.asm")
 	if err != nil {
 		b.Fatal(err)
 	}

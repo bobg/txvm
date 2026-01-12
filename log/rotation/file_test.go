@@ -2,7 +2,6 @@ package rotation
 
 import (
 	"bytes"
-	"io/ioutil"
 	"os"
 	"testing"
 )
@@ -220,7 +219,7 @@ func TestAppend(t *testing.T) {
 	defer os.Remove("x")
 	b0 := []byte("abc\n")
 	b1 := []byte("def\n")
-	err := ioutil.WriteFile("x", b0, 0666)
+	err := os.WriteFile("x", b0, 0666)
 	if err != nil {
 		t.Fatal(err)
 	}

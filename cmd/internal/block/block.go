@@ -113,6 +113,9 @@ func doBuild(_ context.Context, timeStr, snapOut string, args []string) error {
 
 	if snapOut != "" {
 		newSnapshotBytes, err := newSnapshot.Bytes()
+		if err != nil {
+			return errors.Wrap(err, "serializing snapshot")
+		}
 		if err = os.WriteFile(snapOut, newSnapshotBytes, 0644); err != nil {
 			return errors.Wrap(err, "writing snapshot to file")
 		}

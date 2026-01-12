@@ -3,6 +3,7 @@ package rotation
 
 import (
 	"bytes"
+	"io"
 	"os"
 	"strconv"
 )
@@ -87,7 +88,7 @@ func (f *File) write(p []byte) (int, error) {
 		if err != nil {
 			return 0, err
 		}
-		f.w, err = f.f.Seek(0, os.SEEK_END)
+		f.w, err = f.f.Seek(0, io.SeekEnd)
 		if err != nil {
 			return 0, err
 		}

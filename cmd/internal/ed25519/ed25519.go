@@ -5,7 +5,6 @@ import (
 	"encoding/hex"
 	"fmt"
 	"io"
-	"io/ioutil"
 	"os"
 
 	"github.com/bobg/subcmd/v2"
@@ -60,7 +59,7 @@ func doSign(_ context.Context, prvhex string, _ []string) error {
 		return errors.Wrap(err, "decoding private key hex")
 	}
 
-	msg, err := ioutil.ReadAll(os.Stdin)
+	msg, err := io.ReadAll(os.Stdin)
 	if err != nil {
 		return errors.Wrap(err, "reading message from stdin")
 	}
