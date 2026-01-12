@@ -5,8 +5,8 @@ import (
 	"errors"
 	"math"
 
-	"github.com/chain/txvm/crypto/sha3"
-	"github.com/chain/txvm/crypto/sha3pool"
+	"github.com/bobg/txvm/crypto/sha3"
+	"github.com/bobg/txvm/crypto/sha3pool"
 )
 
 var (

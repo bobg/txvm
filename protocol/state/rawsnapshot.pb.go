@@ -5,9 +5,11 @@
 Package state is a generated protocol buffer package.
 
 It is generated from these files:
+
 	rawsnapshot.proto
 
 It has these top-level messages:
+
 	RawSnapshot
 */
 package state
@@ -15,7 +17,7 @@ package state
 import proto "github.com/golang/protobuf/proto"
 import fmt "fmt"
 import math "math"
-import bc "github.com/chain/txvm/protocol/bc"
+import bc "github.com/bobg/txvm/protocol/bc"
 
 // Reference imports to suppress errors if they are not otherwise used.
 var _ = proto.Marshal

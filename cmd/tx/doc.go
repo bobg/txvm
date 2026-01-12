@@ -1,5 +1,4 @@
 /*
-
 Command tx parses and operates on Chain protocol transactions and
 performs various operations on them.
 
@@ -47,42 +46,41 @@ specifies a hex- or JSON-encoded set of tags for the transaction.
 
 Each directive has its own set of arguments:
 
-	issue:
-		-version V       integer version of the asset contract to use
-		-blockchain HEX  hex-encoded blockchain ID for unanchored issuances
-		-tag TAG         hex- or JSON-encoded asset tag
-		-quorum N        integer quorum
-		-prv 'S1 S2 ...' hex-encoded, space-separated private keys for signing
-		-pub 'P1 P2 ...' hex-encoded, space-separated public keys
-		-amount N        integer amount to issue
-		-refdata D       hex- or JSON-encoded reference data
-    -nonce HEX       hex-encoded issuance nonce
+		issue:
+			-version V       integer version of the asset contract to use
+			-blockchain HEX  hex-encoded blockchain ID for unanchored issuances
+			-tag TAG         hex- or JSON-encoded asset tag
+			-quorum N        integer quorum
+			-prv 'S1 S2 ...' hex-encoded, space-separated private keys for signing
+			-pub 'P1 P2 ...' hex-encoded, space-separated public keys
+			-amount N        integer amount to issue
+			-refdata D       hex- or JSON-encoded reference data
+	    -nonce HEX       hex-encoded issuance nonce
 
-	input:
-		-quorum N        integer quorum
-		-prv 'S1 S2 ...' hex-encoded, space-separated private keys for signing
-		-pub 'P1 P2 ...' hex-encoded, space-separated public keys
-		-amount N        integer amount to issue
-		-assetid HEX     hex-encoded asset ID
-		-anchor HEX      hex-encoded anchor
-		-refdata D       hex- or JSON-encoded reference data
-		-version V       integer version of the output [sic] contract to use
+		input:
+			-quorum N        integer quorum
+			-prv 'S1 S2 ...' hex-encoded, space-separated private keys for signing
+			-pub 'P1 P2 ...' hex-encoded, space-separated public keys
+			-amount N        integer amount to issue
+			-assetid HEX     hex-encoded asset ID
+			-anchor HEX      hex-encoded anchor
+			-refdata D       hex- or JSON-encoded reference data
+			-version V       integer version of the output [sic] contract to use
 
-	output:
-		-quorum N        integer quorum
-		-pub 'P1 P2 ...' hex-encoded, space-separated public keys
-		-amount N        integer amount to issue
-		-assetid HEX     hex-encoded asset ID
-		-refdata D       hex- or JSON-encoded reference data
-		-tags T          hex- or JSON-encoded tags
+		output:
+			-quorum N        integer quorum
+			-pub 'P1 P2 ...' hex-encoded, space-separated public keys
+			-amount N        integer amount to issue
+			-assetid HEX     hex-encoded asset ID
+			-refdata D       hex- or JSON-encoded reference data
+			-tags T          hex- or JSON-encoded tags
 
-	retire:
-		-amount N        integer amount to issue
-		-assetid HEX     hex-encoded asset ID
-		-refdata D       hex- or JSON-encoded reference data
+		retire:
+			-amount N        integer amount to issue
+			-assetid HEX     hex-encoded asset ID
+			-refdata D       hex- or JSON-encoded reference data
 
 See example.md for an extended example of creating realistic
 blockchain data.
-
 */
 package main

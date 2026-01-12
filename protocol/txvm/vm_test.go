@@ -5,11 +5,11 @@ import (
 	"testing"
 	"testing/quick"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/protocol/txvm/txvmtest"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/txvmtest"
 )
 
 func TestVMFuzz(t *testing.T) {

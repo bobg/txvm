@@ -1,5 +1,4 @@
 /*
-
 Command hex encodes to or from hexadecimal.
 
 Usage:
@@ -21,6 +20,5 @@ and at the end.
 If n is odd, it is rounded down to the nearest even.
 If n < 2, it suppresses all newlines from the output.
 The default is 2,147,483,647 (2**31 - 1).
-
 */
 package main

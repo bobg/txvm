@@ -1,3 +1,4 @@
+//go:build ignore
 // +build ignore
 
 // This runs at "go generate" time, producing opgen.go from op.go.

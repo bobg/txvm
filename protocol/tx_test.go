@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/bc"
 )
 
 func TestBadMaxNonceWindow(t *testing.T) {

@@ -4,9 +4,9 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
 )
 
 // sample transactions

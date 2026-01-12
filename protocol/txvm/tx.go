@@ -1,8 +1,8 @@
 package txvm
 
 import (
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/merkle"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/merkle"
 )
 
 // ErrUnfinalized is returned when txid is called before finalize.

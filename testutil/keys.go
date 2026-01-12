@@ -3,8 +3,8 @@ package testutil
 import (
 	miscreant "github.com/miscreant/miscreant/go"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/crypto/ed25519/chainkd"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/crypto/ed25519/chainkd"
 )
 
 var (

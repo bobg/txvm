@@ -1,8 +1,8 @@
 package txvm
 
 import (
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm/op"
 )
 
 // ErrBitLen is returned when a binary bitwise op is called

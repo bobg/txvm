@@ -11,12 +11,12 @@ import (
 
 	"github.com/davecgh/go-spew/spew"
 
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/bc/bctest"
-	"github.com/chain/txvm/protocol/patricia"
-	"github.com/chain/txvm/protocol/prottest/memstore"
-	"github.com/chain/txvm/protocol/state"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/bc/bctest"
+	"github.com/bobg/txvm/protocol/patricia"
+	"github.com/bobg/txvm/protocol/prottest/memstore"
+	"github.com/bobg/txvm/protocol/state"
+	"github.com/bobg/txvm/testutil"
 )
 
 func TestGetBlock(t *testing.T) {

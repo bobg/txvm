@@ -1,8 +1,8 @@
 package standard
 
 import (
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
 )
 
 // expects [... refdata value] on the arg stack

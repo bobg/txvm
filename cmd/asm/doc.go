@@ -1,5 +1,4 @@
 /*
-
 Command asm assembles and disassembles
 
 Usage:
@@ -18,6 +17,5 @@ Examples:
 
 	$ echo "6101303833" | hex -d | asm -d
 	[1 verify] contract call
-
 */
 package main

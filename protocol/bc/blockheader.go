@@ -5,8 +5,8 @@ import (
 
 	"github.com/golang/protobuf/proto"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm"
 )
 
 // Hash computes the unique Chain protocol hash of the BlockHeader.

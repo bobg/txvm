@@ -5,7 +5,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 type scanner struct {
@@ -48,7 +48,6 @@ const (
 
 // next reads the next Unicode char into s.ch.
 // s.ch < 0 means end-of-file.
-//
 func (s *scanner) next() {
 	if s.rdOffset < len(s.srcstr) {
 		s.offset = s.rdOffset

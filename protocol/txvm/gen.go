@@ -1,3 +1,4 @@
+//go:build ignore
 // +build ignore
 
 // This runs at "go generate" time, producing opgen.go from op/op.go.
@@ -19,7 +20,7 @@ func main() {
 	out, err := os.Create(opgenName)
 	must(err)
 	fmt.Fprint(out, "// Auto-generated from op/op.go by gen.go\n\npackage txvm\n\n")
-	fmt.Fprintln(out, `import "github.com/chain/txvm/protocol/txvm/op"`)
+	fmt.Fprintln(out, `import "github.com/bobg/txvm/protocol/txvm/op"`)
 
 	fmt.Fprint(out, "var opFuncs [256]func(*VM)\n\n")
 

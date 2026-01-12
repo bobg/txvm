@@ -1,25 +1,23 @@
 package main
 
 import (
-	"io/ioutil"
+	"context"
+	"fmt"
 	"os"
 
-	"github.com/chain/txvm/protocol/txvm"
+	"github.com/bobg/txvm/cmd/internal/vmhash"
 )
 
 func main() {
-	if len(os.Args) < 2 {
-		panic("usage: vmhash funcname <input")
+	if err := run(); err != nil {
+		fmt.Fprintf(os.Stderr, "Error: %s\n", err)
+		os.Exit(1)
 	}
-	funcname := os.Args[1]
-	inp, err := ioutil.ReadAll(os.Stdin)
-	must(err)
-	h := txvm.VMHash(funcname, inp)
-	os.Stdout.Write(h[:])
 }
 
-func must(err error) {
-	if err != nil {
-		panic(err)
+func run() error {
+	if len(os.Args) != 2 {
+		return fmt.Errorf("usage: vmhash funcname <input")
 	}
+	return vmhash.Run(context.Background(), os.Args[1], nil)
 }

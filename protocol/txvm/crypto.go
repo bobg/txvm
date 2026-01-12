@@ -3,9 +3,9 @@ package txvm
 import (
 	"crypto/sha256"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/crypto/sha3"
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/crypto/sha3"
+	"github.com/bobg/txvm/errors"
 )
 
 var (

@@ -10,12 +10,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 func TestSetOutput(t *testing.T) {
 	var buf bytes.Buffer
-	want := "foobar"
+	const want = "foobar"
 	SetOutput(&buf)
 	Printf(context.Background(), want)
 	SetOutput(os.Stdout)

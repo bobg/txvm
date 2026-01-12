@@ -15,7 +15,7 @@ and scalability of a declarative transaction model such as Bitcoin's.
 
 * [TxVM White Paper](https://chain.com/assets/txvm.pdf)
 * [TxVM Specification](specifications/txvm.md)
-* [Documentation for TxVM command line tools](https://godoc.org/github.com/chain/txvm)
+* [Documentation for TxVM command line tools](https://godoc.org/github.com/bobg/txvm)
 * [Presentation](https://www.youtube.com/watch?v=qY_0MJDMBNY)
   and
   [slides](https://cyber.stanford.edu/sites/default/files/txvm_stanford_jan24.pdf)
@@ -31,13 +31,13 @@ Details [here](https://golang.org/cmd/go/#hdr-Preliminary_module_support).
 Run the following command:
 
 ```sh
-go get github.com/chain/txvm/...
+go get github.com/bobg/txvm/...
 ```
 
 ## Testing
 
 ```sh
-go test -race -cover github.com/chain/txvm/...
+go test -race -cover github.com/bobg/txvm/...
 ```
 
 ## Usage
@@ -70,7 +70,7 @@ To compute its transaction log:
 
 For more on the commands `txvm` makes available,
 you can check out the
-[documentation](https://godoc.org/github.com/chain/txvm).
+[documentation](https://godoc.org/github.com/bobg/txvm).
 
 ## Contributing
 

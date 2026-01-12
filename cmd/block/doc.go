@@ -1,5 +1,4 @@
 /*
-
 Command block parses Chain protocol blocks and performs various
 operations on them.
 
@@ -75,6 +74,5 @@ producing the output block.
 The hash subcommand accepts a block or a block header as input (such
 as is produced by the output of the header subcommand). The output is
 the hash of the block header that also serves as the ID of the block.
-
 */
 package main

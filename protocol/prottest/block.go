@@ -6,12 +6,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/protocol"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/prottest/memstore"
-	"github.com/chain/txvm/protocol/state"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/protocol"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/prottest/memstore"
+	"github.com/bobg/txvm/protocol/state"
+	"github.com/bobg/txvm/testutil"
 )
 
 var (

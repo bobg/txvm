@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/prottest/memstore"
-	"github.com/chain/txvm/protocol/state"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/prottest/memstore"
+	"github.com/bobg/txvm/protocol/state"
+	"github.com/bobg/txvm/testutil"
 )
 
 func TestRecoverSnapshotNoAdditionalBlocks(t *testing.T) {

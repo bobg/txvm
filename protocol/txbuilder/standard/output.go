@@ -3,12 +3,14 @@ package standard
 import (
 	"fmt"
 
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
 )
 
 // payToMultisigProg1 expects:
-//   argument stack: [... refdata value {p1,...,p_n} quorum]
+//
+//	argument stack: [... refdata value {p1,...,p_n} quorum]
+//
 // It moves them onto the contract stack and then `output`s a contract
 // that runs a PayToMultisigProgUnlock when next called.
 const payToMultisigProgSrcFmt1 = `
@@ -36,7 +38,9 @@ var (
 )
 
 // payToMultisigProg2 expects:
-//   argument stack: [... refdata tags value {p1,...,p_n} quorum]
+//
+//	argument stack: [... refdata tags value {p1,...,p_n} quorum]
+//
 // It moves them onto the contract stack and then `output`s a contract
 // that runs a PayToMultisigProgUnlock when next called.
 const payToMultisigProgSrcFmt2 = `

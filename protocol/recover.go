@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/state"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/state"
 )
 
 // Recover performs crash recovery, restoring the blockchain

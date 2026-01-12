@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 var wd, _ = os.Getwd()

@@ -6,8 +6,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm/op"
 )
 
 func TestSimpleOpcodes(t *testing.T) {

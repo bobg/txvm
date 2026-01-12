@@ -3,8 +3,8 @@ package txvm
 import (
 	"testing"
 
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/testutil"
 )
 
 func TestIntrospection(t *testing.T) {

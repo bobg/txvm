@@ -7,15 +7,15 @@ import (
 	"sort"
 	"time"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	i10rjson "github.com/chain/txvm/encoding/json"
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/math/checked"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txbuilder/standard"
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/protocol/txvm/txvmutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	i10rjson "github.com/bobg/txvm/encoding/json"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/math/checked"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txbuilder/standard"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/txvmutil"
 )
 
 const latestOutputVersion = 2

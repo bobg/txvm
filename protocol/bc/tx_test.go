@@ -8,11 +8,11 @@ import (
 
 	"github.com/davecgh/go-spew/spew"
 
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/protocol/txvm/txvmtest"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/txvmtest"
+	"github.com/bobg/txvm/testutil"
 )
 
 var zeroes32 [32]byte

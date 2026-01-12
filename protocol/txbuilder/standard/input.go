@@ -3,17 +3,19 @@ package standard
 import (
 	"fmt"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txvm"
-	"github.com/chain/txvm/protocol/txvm/asm"
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/protocol/txvm/txvmutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/txvmutil"
 )
 
 // payToMultisigProgUnlock expects:
-//   argument stack: [... spendrefdata]
-//   contract stack: [... quorum {p1,...,p_n} value]
+//
+//	argument stack: [... spendrefdata]
+//	contract stack: [... quorum {p1,...,p_n} value]
+//
 // It unlocks `value` (placing it on the arg stack) and defers a MultisigProgCheck.
 const payToMultisigProgUnlockSrcFmt = `
 	             # Contract stack                               Argument stack  Log

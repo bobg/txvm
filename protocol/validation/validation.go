@@ -5,9 +5,9 @@ Chain Protocol spec.
 package validation
 
 import (
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/bc"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/bc"
 )
 
 var (

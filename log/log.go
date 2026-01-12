@@ -13,7 +13,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 // context key type

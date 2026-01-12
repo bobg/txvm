@@ -3,8 +3,8 @@ package state
 import (
 	"github.com/golang/protobuf/proto"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/patricia"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/patricia"
 )
 
 func (s *Snapshot) FromBytes(b []byte) error {

@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/crypto/sha3pool"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txbuilder"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/crypto/sha3pool"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txbuilder"
+	"github.com/bobg/txvm/testutil"
 )
 
 // duplicated from core/key/store.go.

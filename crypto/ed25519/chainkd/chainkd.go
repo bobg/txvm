@@ -6,8 +6,8 @@ import (
 	"encoding/binary"
 	"io"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/crypto/ed25519/internal/edwards25519"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/crypto/ed25519/internal/edwards25519"
 )
 
 type (

@@ -1,6 +1,6 @@
 package errors_test
 
-import "github.com/chain/txvm/errors"
+import "github.com/bobg/txvm/errors"
 
 var ErrInvalidKey = errors.New("invalid key")
 

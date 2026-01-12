@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"encoding/json"
 
-	i10rjson "github.com/chain/txvm/encoding/json"
+	i10rjson "github.com/bobg/txvm/encoding/json"
 )
 
 // UnmarshalJSON satisfies the json.Unmarshaler interface.

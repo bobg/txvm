@@ -7,8 +7,8 @@ import (
 	"github.com/golang/protobuf/proto"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm"
 )
 
 // UnsignedBlock describes a block with its transactions but no signatures

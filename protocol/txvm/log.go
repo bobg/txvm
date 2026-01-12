@@ -1,6 +1,6 @@
 package txvm
 
-import "github.com/chain/txvm/errors"
+import "github.com/bobg/txvm/errors"
 
 // ErrFinalized is returned when an op that logs an item
 // is called after finalize has been called.

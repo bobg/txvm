@@ -4,8 +4,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/bc"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/bc"
 )
 
 func empty(t *testing.T) *Snapshot {

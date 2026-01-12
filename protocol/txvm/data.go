@@ -5,7 +5,7 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 // ErrInt is returned when int is called on a byte string

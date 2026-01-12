@@ -1,7 +1,7 @@
 package txvm
 
 import (
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/errors"
 )
 
 type stack []Item

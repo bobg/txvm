@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/chain/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/op"
 )
 
 // Builder helps programmatically build txvm programs.

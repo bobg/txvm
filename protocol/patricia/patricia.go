@@ -23,8 +23,8 @@ import (
 	"bytes"
 	"io"
 
-	"github.com/chain/txvm/crypto/sha3pool"
-	"github.com/chain/txvm/errors"
+	"github.com/bobg/txvm/crypto/sha3pool"
+	"github.com/bobg/txvm/errors"
 )
 
 var (

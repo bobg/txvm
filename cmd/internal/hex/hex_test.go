@@ -1,8 +1,8 @@
-package main
+package hex
 
 import (
 	"bytes"
-	"io/ioutil"
+	"io"
 	"strings"
 	"testing"
 )
@@ -10,7 +10,7 @@ import (
 func TestStripSpace(t *testing.T) {
 	in := "a b c"
 
-	got, err := ioutil.ReadAll(&stripSpaceReader{strings.NewReader(in)})
+	got, err := io.ReadAll(&stripSpaceReader{strings.NewReader(in)})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -24,7 +24,7 @@ func TestStripSpace(t *testing.T) {
 func TestEncode(t *testing.T) {
 	in := "\xab\xcd"
 
-	got, err := ioutil.ReadAll(&encodeReader{strings.NewReader(in)})
+	got, err := io.ReadAll(&encodeReader{strings.NewReader(in)})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -38,7 +38,7 @@ func TestEncode(t *testing.T) {
 func TestDecode(t *testing.T) {
 	in := "abcd"
 
-	got, err := ioutil.ReadAll(&decodeReader{r: strings.NewReader(in)})
+	got, err := io.ReadAll(&decodeReader{r: strings.NewReader(in)})
 	if err != nil {
 		t.Fatal(err)
 	}

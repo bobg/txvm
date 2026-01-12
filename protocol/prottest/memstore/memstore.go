@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/state"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/state"
 )
 
 // MemStore satisfies the Store interface.

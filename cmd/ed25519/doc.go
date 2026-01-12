@@ -1,5 +1,4 @@
 /*
-
 Command ed25519 creates and manipulates ed25519 public and private keys.
 
 Usage:
@@ -16,6 +15,5 @@ The verify subcommand verifies a signature with a message and a public key.
 
 The verify subcommand prints "OK" or "BAD" to stdout unless the -s ("silent") flag is given.
 The program exits with 0 when the signature is verified, nonzero when it's not.
-
 */
 package main

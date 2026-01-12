@@ -5,10 +5,10 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txvm/txvmutil"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txvm/txvmutil"
+	"github.com/bobg/txvm/testutil"
 )
 
 // TestSeeds ensures we don't change our standard contracts without

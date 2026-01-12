@@ -6,11 +6,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm/asm"
-	"github.com/chain/txvm/protocol/txvm/txvmtest"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/protocol/txvm/txvmtest"
+	"github.com/bobg/txvm/testutil"
 )
 
 var testBlockBytes = mustDecodeHex(

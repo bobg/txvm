@@ -3,7 +3,7 @@ package chainkd
 import (
 	"io"
 
-	"github.com/chain/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/crypto/ed25519"
 )
 
 // Utility functions

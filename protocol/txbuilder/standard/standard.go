@@ -3,8 +3,8 @@
 package standard
 
 import (
-	"github.com/chain/txvm/protocol/txvm/op"
-	"github.com/chain/txvm/protocol/txvm/txvmutil"
+	"github.com/bobg/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/protocol/txvm/txvmutil"
 )
 
 // VerifyTxID returns a program that verifies the txid matches the

@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/prottest/memstore"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/prottest/memstore"
 )
 
 func TestNewChainHeight(t *testing.T) {

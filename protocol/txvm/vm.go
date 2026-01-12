@@ -1,9 +1,9 @@
 package txvm
 
 import (
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/math/checked"
-	"github.com/chain/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/math/checked"
+	"github.com/bobg/txvm/protocol/txvm/op"
 )
 
 //go:generate go run gen.go

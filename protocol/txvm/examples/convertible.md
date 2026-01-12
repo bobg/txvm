@@ -69,7 +69,7 @@ in which some amount of the partner asset is destroyed while dictating how many 
 
 We’ll treat the case of normal issuance as solved.
 You can see how Chain does issuance in
-[the standard asset-issuance contract](https://github.com/chain/txvm/blob/main/protocol/txbuilder/standard/issue.go)
+[the standard asset-issuance contract](https://github.com/bobg/txvm/blob/main/protocol/txbuilder/standard/issue.go)
 in the chain/txvm GitHub repo.
 
 For conversion,
@@ -134,7 +134,7 @@ and the tuple full of pubkeys on the argument stack.
 in addition to the pre-tag tuple.)
 
 The specification for how an asset ID is computed can be found
-[here](https://github.com/chain/txvm/blob/main/specifications/txvm.md#asset-id).
+[here](https://github.com/bobg/txvm/blob/main/specifications/txvm.md#asset-id).
 
 ```
            contract stack                           arg stack
@@ -209,7 +209,7 @@ Here’s where we would insert the standard asset-issuance contract
 (which,
 again,
 can be found
-[here](https://github.com/chain/txvm/blob/main/specifications/txvm.md#asset-id)).
+[here](https://github.com/bobg/txvm/blob/main/specifications/txvm.md#asset-id)).
 It needs to be followed by:
 
 ```

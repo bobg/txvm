@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/protocol/txvm/op"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/protocol/txvm/op"
 )
 
 // Item is an interface for all txvm stack items.

@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/chain/txvm/errors"
-	"github.com/chain/txvm/math/checked"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/merkle"
-	"github.com/chain/txvm/protocol/state"
+	"github.com/bobg/txvm/errors"
+	"github.com/bobg/txvm/math/checked"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/merkle"
+	"github.com/bobg/txvm/protocol/state"
 )
 
 // Some defaults.

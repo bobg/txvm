@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/testutil"
 )
 
 var filledBlock = &BlockHeader{

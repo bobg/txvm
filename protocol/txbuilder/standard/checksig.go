@@ -1,8 +1,10 @@
 package standard
 
 // multisigProgCheckSrc expects:
-//   argument stack: [... s1 s2 ... s_n prog]
-//   contract stack: [... quorum {p1, p2, ..., p_n} anchor]
+//
+//	argument stack: [... s1 s2 ... s_n prog]
+//	contract stack: [... quorum {p1, p2, ..., p_n} anchor]
+//
 // It checks that each `s_i` is a valid signature of
 // the program string `prog`||`anchor` for a public key `p_i`.
 // There must be exactly `quorum` such valid signatures;

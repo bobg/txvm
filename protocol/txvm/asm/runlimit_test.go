@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/protocol/txvm"
+	"github.com/bobg/txvm/protocol/txvm"
 )
 
 func TestRunlimits(t *testing.T) {

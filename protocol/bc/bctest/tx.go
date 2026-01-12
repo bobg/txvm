@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txvm/asm"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txvm/asm"
+	"github.com/bobg/txvm/testutil"
 )
 
 // EmptyTx produces a minimal valid transaction from "nonce" and

@@ -11,8 +11,8 @@ import (
 	"testing"
 	"testing/quick"
 
-	"github.com/chain/txvm/crypto/sha3"
-	"github.com/chain/txvm/testutil"
+	"github.com/bobg/txvm/crypto/sha3"
+	"github.com/bobg/txvm/testutil"
 )
 
 func BenchmarkSingleInsert(b *testing.B) {

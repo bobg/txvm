@@ -4,10 +4,10 @@ import (
 	"bytes"
 	"sync"
 
-	"github.com/chain/txvm/crypto/ed25519"
-	"github.com/chain/txvm/protocol/bc"
-	"github.com/chain/txvm/protocol/txbuilder/standard"
-	"github.com/chain/txvm/protocol/txvm"
+	"github.com/bobg/txvm/crypto/ed25519"
+	"github.com/bobg/txvm/protocol/bc"
+	"github.com/bobg/txvm/protocol/txbuilder/standard"
+	"github.com/bobg/txvm/protocol/txvm"
 )
 
 // Result is a container for information that can be parsed from the
